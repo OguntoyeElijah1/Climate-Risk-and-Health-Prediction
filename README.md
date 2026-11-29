@@ -71,7 +71,7 @@ Additional files retained in the private Google Drive project folder include the
 
 ### Visualizations
 
-Once the `figures` folder has been uploaded using the layout shown above, GitHub will display these images:
+Once the `figures` folder has been uploaded using the layout shown above
 
 ![Comparison of model F1-score and ROC-AUC](model_outputs/figures/model_comparison.png)
 
