@@ -1,0 +1,4 @@
+model,accuracy,precision,recall,f1,roc_auc
+HistGradientBoosting,0.7249,0.7828,0.7991,0.7906,0.7993
+Logistic Regression,0.7467,0.7646,0.8826,0.8193,0.8038
+Random Forest,0.7367,0.7881,0.8151,0.8012,0.8047
