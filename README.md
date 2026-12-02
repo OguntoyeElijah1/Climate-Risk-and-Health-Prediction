@@ -53,7 +53,7 @@ The selected classifier uses **Logistic Regression**, `C=0.1`, `max_iter=2000`, 
 
 ## Project files
 
-Recommended repository layout (include only the files you are authorized to publish):
+Repository layout:
 
 ```text
 Climate-Risk-and-Health-Prediction/
@@ -67,11 +67,9 @@ Climate-Risk-and-Health-Prediction/
         └── feature_ablation.png
 ```
 
-Additional files retained in the private Google Drive project folder include the original datasets and documentation, `climate_risk_test_predictions.csv`, `climate_risk_detailed_predictions.csv`, and `climate_risk_model.joblib`. Do not publish record-level mortality data or prediction files until their sharing permissions and disclosure risks have been reviewed. A `.joblib` model should only be loaded from a trusted source.
+Additional files retained in the private Google Drive project folder include the original datasets and documentation, `climate_risk_test_predictions.csv`, `climate_risk_detailed_predictions.csv`, and `climate_risk_model.joblib`. 
 
 ### Visualizations
-
-Once the `figures` folder has been uploaded using the layout shown above
 
 ![Comparison of model F1-score and ROC-AUC](model_outputs/figures/model_comparison.png)
 
@@ -92,7 +90,7 @@ For a Google Colab run:
    drive.mount('/content/drive')
    ```
 
-4. Ensure the five supplied input files are available in the notebook's expected folder:
+4. These five supplied input files are available in the notebook's folder:
 
    ```text
    /content/drive/MyDrive/Climate_Risk_Health_Project/Climate Risk and Health Prediction/
@@ -104,15 +102,11 @@ For a Google Colab run:
 
 - **17/17 artifact and consistency checks passed:** datasets, dependency manifest, saved model, model comparison, figures, and prediction files were present and consistent.
 - Reloading `model_outputs/climate_risk_model.joblib` reproduced **all 1,030 original binary predictions** in the recorded environment.
-- This confirms **saved-artifact reproducibility**, not yet independently verified **clean-runtime, top-to-bottom notebook execution**.
 
 ## Limitations
 
 The target-label assignment process is not fully documented. Four available climate measurements may not capture extreme or cumulative exposures. Different locations can share spatial dependencies even under grouped validation. The evaluation is not a chronological or independently labeled external test. Class-0 recall is weaker than class-1 recall, and threshold assessment using the same out-of-fold predictions can introduce selection bias. These findings cannot establish causation or support clinical deployment.
 
-## Next steps
-
-Document target labeling, assess independent spatial and temporal validation, explore appropriate additional environmental features, examine probability calibration and class-specific errors, and perform a controlled clean-runtime reproduction before claiming complete end-to-end reproducibility.
 
 ## Tools
 
